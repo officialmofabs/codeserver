@@ -109,7 +109,7 @@
 		"react-virtualized-auto-sizer": "1.0.24",
 		"react-window": "1.8.11",
 		"recharts": "2.15.0",
-		"remark-gfm": "4.0.0",
+		"remark-gfm": "4.0.1",
 		"resize-observer-polyfill": "1.5.1",
 		"semver": "7.6.2",
 		"tailwind-merge": "2.6.0",
